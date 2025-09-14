@@ -15,3 +15,15 @@ variable "ecr_repo_name" {
   type        = string
   default     = "sawattaya"
 }
+
+variable "jenkins_instance_type" {
+  description = "EC2 instance type for Jenkins"
+  type        = string
+  default     = "t3.medium"
+}
+
+variable "key_pair_name" {
+  description = "AWS Key Pair name for EC2 access"
+  type        = string
+  default     = "jenkins-key"
+}

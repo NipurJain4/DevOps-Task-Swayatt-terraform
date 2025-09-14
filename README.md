@@ -4,11 +4,12 @@ Infrastructure as Code for the Swayatt Logo Server DevOps pipeline using Terrafo
 
 ## 🏗️ Infrastructure Components
 
+- **Jenkins Master**: EC2 instance with Docker, AWS CLI, kubectl, Helm
 - **EKS Cluster**: Kubernetes cluster with 2 worker nodes
 - **VPC**: Custom VPC with public/private subnets
 - **ECR Repository**: Container registry for Docker images
+- **IAM Roles**: Jenkins permissions for ECR/EKS access
 - **Security Groups**: Network security configurations
-- **IAM Roles**: Required permissions for EKS
 
 ## 🚀 Quick Start
 
@@ -46,11 +47,13 @@ aws eks update-kubeconfig --region ap-south-1 --name swayatt-eks-cluster
 
 | Resource | Description |
 |----------|-------------|
+| EC2 Instance | Jenkins master with all tools |
 | EKS Cluster | Managed Kubernetes cluster |
 | VPC | Virtual Private Cloud with subnets |
 | ECR Repository | Container image registry |
+| IAM Roles | Jenkins ECR/EKS permissions |
 | Security Groups | Network access controls |
-| IAM Roles | Service permissions |
+| Elastic IP | Static IP for Jenkins |
 
 ## 🔗 Related Repositories
 
